@@ -1,0 +1,12 @@
+ucimlrepo
+pandas
+numpy
+matplotlib
+seaborn
+jupyterlab
+ipykernel
+scikit-learn
+lifetimes
+joblib
+streamlit
+plotly
